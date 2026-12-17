@@ -141,7 +141,7 @@ def extraer_datos_pdf(ruta_pdf, contador_ot):
                 "VENDOR": vendor,    # <-- Llenado desde el nombre del archivo
                 "OT": ot_numero,     # <-- Llenado desde el nombre del archivo
                 "COLLI": colli,
-                "WEIGHT": weight,
+                "WEIGHT":peso_calculado,
                 "Numeracion": i,
                 "INFO": ""
             })
